@@ -1,0 +1,860 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510175854MBKLXH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510175854SIHSQY</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>CRIME STORIES: REPORT A CRIME IN YOUR CITY</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>NURIA ARROYO REJANO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778426919030</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>476bfea0-039a-4271-b174-cee426daab4d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INICIO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>476bfea0-039a-4271-b174-cee426daab4d</odePageId>
+      <odeBlockId>block-1778424847825-ot2rrumro</odeBlockId>
+      <blockName>PORTADA</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>476bfea0-039a-4271-b174-cee426daab4d</odePageId>
+          <odeBlockId>block-1778424847825-ot2rrumro</odeBlockId>
+          <odeIdeviceId>idevice-1778424847823-mnsh444zc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Producto final de una situación de aprendizaje para 3º ESO en la asignatura de Inglés</p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/portada.jpg" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Crime Stories</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778424847823-mnsh444zc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Producto final de una situación de aprendizaje para 3º ESO en la asignatura de Inglés</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/portada.jpg\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Crime Stories</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778424983742-moocwsra2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778424983742-moocwsra2</odePageId>
+      <odeBlockId>block-1778424994393-iusd2madp</odeBlockId>
+      <blockName>INFORMACIÓN</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778424983742-moocwsra2</odePageId>
+          <odeBlockId>block-1778424994393-iusd2madp</odeBlockId>
+          <odeIdeviceId>idevice-1778424994390-b2rp2rwyg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente <a href="https://docs.google.com/document/d/1mQBxSgAsVbummvYE1SglsAEGQRGU8-Bl1OMgn6QvywA/edit?tab=t.0" target="_blank" title="" rel="noopener">enlace</a> se encuentra toda la información de este proyecto: título, centro de interés, nivel, temporalización, materias implicadas, idioma, descripción general del aprendizaje y justificación.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778424994390-b2rp2rwyg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente <a href=\"https://docs.google.com/document/d/1mQBxSgAsVbummvYE1SglsAEGQRGU8-Bl1OMgn6QvywA/edit?tab=t.0\" target=\"_blank\" title=\"\" rel=\"noopener\">enlace</a> se encuentra toda la información de este proyecto: título, centro de interés, nivel, temporalización, materias implicadas, idioma, descripción general del aprendizaje y justificación.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425186729-61ahlqscf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425186729-61ahlqscf</odePageId>
+      <odeBlockId>block-1778425200540-sai595hlo</odeBlockId>
+      <blockName>DETALLES DEL PRODUCTO FINAL</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425186729-61ahlqscf</odePageId>
+          <odeBlockId>block-1778425200540-sai595hlo</odeBlockId>
+          <odeIdeviceId>idevice-1778425200538-59debdutu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final está dirigido al <strong>alumnado de 3º ESO</strong>. Para la realización del mismo, los estudiantes deben <strong>investigar en grupo un caso de crimen y realizar una presentación oral en inglés</strong> haciendo uso de la herramienta digital <strong>Canva</strong>. </p>
+<p>El objetivo principal del uso de esta herramienta es que puedan elaborar una presentación visual que complemente su exposición oral, donde organicen la información de manera clara, estructurada y atractiva. Otro de los objetivos es el desarrollo de la competencia digital por medio de la creación de este tipo de tareas. </p>
+<p>En la preparación de este producto, la elección de la herramienta Canva se justifica por la facilidad que presenta y por su carácter intuitivo y accesible para el alumnado. Es una herramienta que no requiere conocimientos técnicos muy avanzados y que permite fomentar la creatividad. Canva tiene disponibles muchas plantillas, recursos visuales y opciones de trabajo colaborativo, un aspecto clave que facilita la elaboración del producto final en grupo siguiendo la metodología planteada en este proyecto.</p>
+<p>Atendiendo al contexto del centro y al alumnado de 3ºESO, esta herramienta permite trabajar de manera online y no solo trabajar en clase, sino también desde casa y este aspecto resulta útil teniendo en cuenta que en el aula pueden surgir fallos de conexión, problemas con el acceso a dispositivos o a las cuentas oficiales de cada estudiante, como ya han surgido en sesiones anteriores. </p>
+<p>Como ya se ha mencionado anteriormente, el uso de esta herramienta favorece el desarrollo de la competencia digital del alumnado, el uso de herramientas digitales, ayuda a que sepan organizar la información que necesitan trabajar, que seleccionen la información esencial y que creen materiales propios con el fin de comunicar de manera visual lo que también se espera que expresen de manera oral.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425200538-59debdutu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final está dirigido al <strong>alumnado de 3º ESO</strong>. Para la realización del mismo, los estudiantes deben <strong>investigar en grupo un caso de crimen y realizar una presentación oral en inglés</strong> haciendo uso de la herramienta digital <strong>Canva</strong>. </p>\n<p>El objetivo principal del uso de esta herramienta es que puedan elaborar una presentación visual que complemente su exposición oral, donde organicen la información de manera clara, estructurada y atractiva. Otro de los objetivos es el desarrollo de la competencia digital por medio de la creación de este tipo de tareas. </p>\n<p>En la preparación de este producto, la elección de la herramienta Canva se justifica por la facilidad que presenta y por su carácter intuitivo y accesible para el alumnado. Es una herramienta que no requiere conocimientos técnicos muy avanzados y que permite fomentar la creatividad. Canva tiene disponibles muchas plantillas, recursos visuales y opciones de trabajo colaborativo, un aspecto clave que facilita la elaboración del producto final en grupo siguiendo la metodología planteada en este proyecto.</p>\n<p>Atendiendo al contexto del centro y al alumnado de 3ºESO, esta herramienta permite trabajar de manera online y no solo trabajar en clase, sino también desde casa y este aspecto resulta útil teniendo en cuenta que en el aula pueden surgir fallos de conexión, problemas con el acceso a dispositivos o a las cuentas oficiales de cada estudiante, como ya han surgido en sesiones anteriores. </p>\n<p>Como ya se ha mencionado anteriormente, el uso de esta herramienta favorece el desarrollo de la competencia digital del alumnado, el uso de herramientas digitales, ayuda a que sepan organizar la información que necesitan trabajar, que seleccionen la información esencial y que creen materiales propios con el fin de comunicar de manera visual lo que también se espera que expresen de manera oral.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425265540-w30souyvr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ORGANIZACIÓN Y TEMPORALIZACIÓN</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORGANIZACIÓN Y TEMPORALIZACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425265540-w30souyvr</odePageId>
+      <odeBlockId>block-1778425268432-eu1mjpobv</odeBlockId>
+      <blockName>LÍNEA TEMPORAL PARA EL TRABAJO</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425265540-w30souyvr</odePageId>
+          <odeBlockId>block-1778425268432-eu1mjpobv</odeBlockId>
+          <odeIdeviceId>idevice-1778425268430-lq5urntfu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La siguiente línea temporal muestra la información necesaria para cada una de las sesiones en las que se debe trabajar en el proyecto.</p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/Timetable - Crime Stories.png" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Línea Temporal</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425268430-lq5urntfu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La siguiente línea temporal muestra la información necesaria para cada una de las sesiones en las que se debe trabajar en el proyecto.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/Timetable - Crime Stories.png\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Línea Temporal</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425419628-egjxzhobt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS PARA EL ALUMNADO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS PARA EL ALUMNADO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425419628-egjxzhobt</odePageId>
+      <odeBlockId>block-1778425422734-4loy9gmhs</odeBlockId>
+      <blockName>PADLET</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425419628-egjxzhobt</odePageId>
+          <odeBlockId>block-1778425422734-4loy9gmhs</odeBlockId>
+          <odeIdeviceId>idevice-1778425422732-dahj2pws5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El siguiente <strong>Padlet</strong>, elaborado por la autora de este trabajo, contiene los recursos y materiales necesarios que el alumnado debe utilizar para el correcto desarrollo del proyecto Crime Stories. </p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/5qrzprpdiqr09bmw" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425422732-dahj2pws5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El siguiente <strong>Padlet</strong>, elaborado por la autora de este trabajo, contiene los recursos y materiales necesarios que el alumnado debe utilizar para el correcto desarrollo del proyecto Crime Stories. </p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/5qrzprpdiqr09bmw\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425588564-hho6u7z66</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS PARA LOS DOCENTES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS PARA LOS DOCENTES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425588564-hho6u7z66</odePageId>
+      <odeBlockId>block-1778425590897-i2uvr6sk5</odeBlockId>
+      <blockName>Symbaloo</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425588564-hho6u7z66</odePageId>
+          <odeBlockId>block-1778425590897-i2uvr6sk5</odeBlockId>
+          <odeIdeviceId>idevice-1778425590895-2pcppbypy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el enlace que encontraréis en esta sección podréis ir a <a href="https://www.symbaloo.com/shared/AAAAA_VQZuIAA41_W3Q7Vg==" title="">Symbaloo</a>, una herramienta que permite recopilar recursos para los docentes. La siguiente recopilación de herramientas ha sido elaborada por la autora de este proyecto y en ella se incluyen todas las herramientas y recursos utilizados en el día a día en el aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425590895-2pcppbypy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el enlace que encontraréis en esta sección podréis ir a <a href=\"https://www.symbaloo.com/shared/AAAAA_VQZuIAA41_W3Q7Vg==\" title=\"\">Symbaloo</a>, una herramienta que permite recopilar recursos para los docentes. La siguiente recopilación de herramientas ha sido elaborada por la autora de este proyecto y en ella se incluyen todas las herramientas y recursos utilizados en el día a día en el aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425747543-i2qhl6l0h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SEGURIDAD DIGITAL</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425747543-i2qhl6l0h</odePageId>
+      <odeBlockId>block-1778425750270-zlunpkxrp</odeBlockId>
+      <blockName>INFORMACIÓN SOBRE SEGURIDAD DIGITAL PARA EL ALUMNADO</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425747543-i2qhl6l0h</odePageId>
+          <odeBlockId>block-1778425750270-zlunpkxrp</odeBlockId>
+          <odeIdeviceId>idevice-1778425750269-mac3agycx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Seguridad Digital</strong></p>
+<figure class="exe-figure position-center" style="width: 1545px;"><img src="{{context_path}}/content/resources/Tarea 2.3. Nuria Arroyo Rejano.png" width="1545" height="1999" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Seguridad digital para el alumnado</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425750269-mac3agycx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Seguridad Digital</strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 1545px;\"><img src=\"{{context_path}}/content/resources/Tarea 2.3. Nuria Arroyo Rejano.png\" width=\"1545\" height=\"1999\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Seguridad digital para el alumnado</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425881783-rl241cm6i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425881783-rl241cm6i</odePageId>
+      <odeBlockId>block-1778425915197-lzmmvvwgs</odeBlockId>
+      <blockName>Información</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425881783-rl241cm6i</odePageId>
+          <odeBlockId>block-1778425915197-lzmmvvwgs</odeBlockId>
+          <odeIdeviceId>idevice-1778425915195-catb2z6ua</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En los siguientes subapartados se recogen los instrumentos de evaluación utilizados para este trabajo. Esa misma información que encontraréis se recoge en el siguiente <a href="https://docs.google.com/document/d/1WLcJO7Y_PzYisiTrNxZFK0zlH9PEsO-obRnLuAJq7g0/edit?tab=t.0" target="_blank" title="" rel="noopener">enlace</a>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425915195-catb2z6ua","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En los siguientes subapartados se recogen los instrumentos de evaluación utilizados para este trabajo. Esa misma información que encontraréis se recoge en el siguiente <a href=\"https://docs.google.com/document/d/1WLcJO7Y_PzYisiTrNxZFK0zlH9PEsO-obRnLuAJq7g0/edit?tab=t.0\" target=\"_blank\" title=\"\" rel=\"noopener\">enlace</a>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778425998903-eowyul2l1</odePageId>
+  <odeParentPageId>page-1778425881783-rl241cm6i</odeParentPageId>
+  <pageName>Instrumentos de Evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778425998903-eowyul2l1</odePageId>
+      <odeBlockId>block-1778426002172-tapr2vift</odeBlockId>
+      <blockName>Lista de Cotejo</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425998903-eowyul2l1</odePageId>
+          <odeBlockId>block-1778426002172-tapr2vift</odeBlockId>
+          <odeIdeviceId>idevice-1778426002170-y1z5w1w99</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta lista de cotejo se usará durante el proceso de desarrollo del trabajo como instrumento de evaluación formativa. El objetivo es tener un seguimiento del proceso de trabajo de cada grupo de trabajo, teniendo en cuenta aspectos relacionados con el análisis del caso, la participación en el grupo, el uso de las herramientas digitales propuestas, entre otros aspectos.</p>
+<p>Con este instrumento se podrá recopilar información para identificar dificultades en el proceso de trabajo, problemas con la organización del mismo, la participación dentro de cada grupo o  los problemas relacionados con la tecnología.</p>
+<p>Con los datos que se recojan se podrá dar un feedback al alumnado, con el objetivo de ajustar determinados aspectos en futuros trabajos. </p>
+<p></p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/Lista de cotejo.png" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Lista de Cotejo</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426002170-y1z5w1w99","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta lista de cotejo se usará durante el proceso de desarrollo del trabajo como instrumento de evaluación formativa. El objetivo es tener un seguimiento del proceso de trabajo de cada grupo de trabajo, teniendo en cuenta aspectos relacionados con el análisis del caso, la participación en el grupo, el uso de las herramientas digitales propuestas, entre otros aspectos.</p>\n<p>Con este instrumento se podrá recopilar información para identificar dificultades en el proceso de trabajo, problemas con la organización del mismo, la participación dentro de cada grupo o  los problemas relacionados con la tecnología.</p>\n<p>Con los datos que se recojan se podrá dar un feedback al alumnado, con el objetivo de ajustar determinados aspectos en futuros trabajos. </p>\n<p></p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/Lista de cotejo.png\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Lista de Cotejo</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778425998903-eowyul2l1</odePageId>
+      <odeBlockId>block-1778426081492-xuvw4xmfv</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425998903-eowyul2l1</odePageId>
+          <odeBlockId>block-1778426081492-xuvw4xmfv</odeBlockId>
+          <odeIdeviceId>idevice-1778426081491-kwvf5cm7d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta rúbrica se utilizará en la última sesión dedicada al proyecto y está elaborada para evaluar al alumnado teniendo en cuenta los criterios de evaluación elegidos para esta tarea. </p>
+<p>La profesora utilizará esta rúbrica como instrumento de evaluación y la compartirá previamente con el alumnado para que conozca qué se pedirá para poder alcanzar el mejor resultado. </p>
+<p>Los datos que se obtengan tras utilizar la rúbrica permitirán identificar el nivel de desarrollo de la competencia comunicativa en inglés, cómo han analizado e inferido la información proporcionada, cómo han utilizado las herramientas digitales, la organización y participación del grupo.</p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/rúbrica.png" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Rúbrica</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426081491-kwvf5cm7d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta rúbrica se utilizará en la última sesión dedicada al proyecto y está elaborada para evaluar al alumnado teniendo en cuenta los criterios de evaluación elegidos para esta tarea. </p>\n<p>La profesora utilizará esta rúbrica como instrumento de evaluación y la compartirá previamente con el alumnado para que conozca qué se pedirá para poder alcanzar el mejor resultado. </p>\n<p>Los datos que se obtengan tras utilizar la rúbrica permitirán identificar el nivel de desarrollo de la competencia comunicativa en inglés, cómo han analizado e inferido la información proporcionada, cómo han utilizado las herramientas digitales, la organización y participación del grupo.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/rúbrica.png\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Rúbrica</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778425998903-eowyul2l1</odePageId>
+      <odeBlockId>block-1778426140162-lamr0d4t4</odeBlockId>
+      <blockName>Diana de Autoevaluación</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778425998903-eowyul2l1</odePageId>
+          <odeBlockId>block-1778426140162-lamr0d4t4</odeBlockId>
+          <odeIdeviceId>idevice-1778426140161-xzi76i17j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este instrumento de evaluación se utilizará para que el alumnado reflexione sobre su propio proceso de aprendizaje una vez haya terminado la exposición en inglés. El uso de esta diana de autoevaluación fomentará en el alumnado la autoevaluación y conciencia sobre su propio aprendizaje. Los datos que se recojan no solo será útiles para la calificación de la tarea, sino también para detectar posibles dificultades y mejorar en futuras tareas que se propongan en el grupo.</p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/Diana de Autoevaluación.png" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Diana de Autoevaluación</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426140161-xzi76i17j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este instrumento de evaluación se utilizará para que el alumnado reflexione sobre su propio proceso de aprendizaje una vez haya terminado la exposición en inglés. El uso de esta diana de autoevaluación fomentará en el alumnado la autoevaluación y conciencia sobre su propio aprendizaje. Los datos que se recojan no solo será útiles para la calificación de la tarea, sino también para detectar posibles dificultades y mejorar en futuras tareas que se propongan en el grupo.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/Diana de Autoevaluación.png\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Diana de Autoevaluación</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778426290150-dpn9svgv6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778426290150-dpn9svgv6</odePageId>
+      <odeBlockId>block-1778426293476-ubbr91upj</odeBlockId>
+      <blockName>CONEXIÓN CURRICULAR</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778426290150-dpn9svgv6</odePageId>
+          <odeBlockId>block-1778426293476-ubbr91upj</odeBlockId>
+          <odeIdeviceId>idevice-1778426293475-mmt6tuzdp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La siguiente tabla muestra la relación curricular con las distintas actividades que hay que hacer en el proyecto. En ella se puede observar la tarea asociada al criterio de evaluación, el agrupamiento que habrá en esa parte del proyecto, el tiempo aproximado que se debe invertir y las herramientas que el alumnado debe utilizar en cada una de ellas.</p>
+<figure class="exe-figure position-center" style="width: 1920px;"><img src="{{context_path}}/content/resources/guía didáctica.png" width="1920" height="1080" alt="" />
+<figcaption class="figcaption"><span class="author">Nuria Arroyo Rejano</span>. <span class="title"><em>Guía didáctica</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426293475-mmt6tuzdp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La siguiente tabla muestra la relación curricular con las distintas actividades que hay que hacer en el proyecto. En ella se puede observar la tarea asociada al criterio de evaluación, el agrupamiento que habrá en esa parte del proyecto, el tiempo aproximado que se debe invertir y las herramientas que el alumnado debe utilizar en cada una de ellas.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1920px;\"><img src=\"{{context_path}}/content/resources/guía didáctica.png\" width=\"1920\" height=\"1080\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Nuria Arroyo Rejano</span>. <span class=\"title\"><em>Guía didáctica</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778426487295-t0643vz8f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778426487295-t0643vz8f</odePageId>
+      <odeBlockId>block-1778426489464-ro2buapsq</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778426487295-t0643vz8f</odePageId>
+          <odeBlockId>block-1778426489464-ro2buapsq</odeBlockId>
+          <odeIdeviceId>idevice-1778426489463-5wkn8235h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título del proyecto:</strong> CRIME STORIES: REPORT A CRIME IN YOUR CITY</p>
+<p><strong>Descripción: </strong>Proyecto para 3º ESO teniendo como objetivo que el alumnado desarrolle su competencia comunicativa en inglés, su competencia digital y se fomente el trabajo en grupo.</p>
+<p><strong>Autoría:</strong> Nuria Arroyo Rejano</p>
+<p><strong>Licencia:</strong> <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" title="" rel="noopener">Creative Commons BY-SA 4.0</a></p>
+<p>El contenido de este proyecto ha sido creado utilizando la herramienta <a href="https://exelearning.net/" target="_blank" title="" rel="noopener">eXeLearning</a>, editor de recursos educativos interactivos gratuito y de código abierto</p>
+<p><br /></p>
+<div style="text-align: center; margin-top: 20px;"><a href="Crime Stories Project.elpx" download="" style="background-color: #00b050; color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block;"> ⬇ Descargar el fichero .elpx </a></div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426489463-5wkn8235h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título del proyecto:</strong> CRIME STORIES: REPORT A CRIME IN YOUR CITY</p>\n<p><strong>Descripción: </strong>Proyecto para 3º ESO teniendo como objetivo que el alumnado desarrolle su competencia comunicativa en inglés, su competencia digital y se fomente el trabajo en grupo.</p>\n<p><strong>Autoría:</strong> Nuria Arroyo Rejano</p>\n<p><strong>Licencia:</strong> <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\" target=\"_blank\" title=\"\" rel=\"noopener\">Creative Commons BY-SA 4.0</a></p>\n<p>El contenido de este proyecto ha sido creado utilizando la herramienta <a href=\"https://exelearning.net/\" target=\"_blank\" title=\"\" rel=\"noopener\">eXeLearning</a>, editor de recursos educativos interactivos gratuito y de código abierto</p>\n<p><br /></p>\n<div style=\"text-align: center; margin-top: 20px;\"><a href=\"Crime Stories Project.elpx\" download=\"\" style=\"background-color: #00b050; color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block;\"> ⬇ Descargar el fichero .elpx </a></div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
